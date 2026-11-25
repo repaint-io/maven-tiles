@@ -229,15 +229,6 @@
         </executions>
       </plugin>
       <plugin>
-        <groupId>org.jreleaser</groupId>
-        <artifactId>jreleaser-maven-plugin</artifactId>
-        <version>1.25.0</version>
-        <inherited>false</inherited>
-        <configuration>
-          <configFile>jreleaser.yml</configFile>
-        </configuration>
-      </plugin>
-      <plugin>
         <groupId>org.apache.maven.plugins</groupId>
         <artifactId>maven-scm-plugin</artifactId>
         <version>2.2.1</version>

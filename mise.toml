@@ -1,6 +1,6 @@
 [tools]
-# Build on Temurin 17 (pinned to an exact release for reproducible builds).
-java = "temurin-17.0.21.1+2"
+# Build on the latest Temurin 27 (pinned to an exact release for reproducible builds).
+java = "temurin-27.0.1.1+4"
 "aqua:restechnica/semverbot" = "latest"
 
 [tasks.release]

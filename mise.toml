@@ -23,6 +23,11 @@ mvn clean install deploy njord:publish
 '''
 
 [tasks.github-release]
+usage = '''
+arg "[mode]" help="semverbot bump mode passed through to the release task" default="patch"
+'''
+depends = ["release {{usage.mode}}"]
+confirm = "Are you happy with the Maven Central release? Are you sure you want to deploy the Github release?"
 run = '''
 mvn njord:publish -Dnjord.publisher=jreleaser
 '''

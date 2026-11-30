@@ -17,7 +17,9 @@ project:
       artifactId: tiles-maven-plugin
 release:
   github:
-    overwrite: true
+    overwrite: false
+    update:
+      enabled: true
     branch: master
     tagName: v{{projectVersion}}
     releaseName: 'Release v{{projectVersion}}'

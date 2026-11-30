@@ -29,6 +29,13 @@ arg "[mode]" help="semverbot bump mode passed through to the release task" defau
 depends = ["release {{usage.mode}}"]
 confirm = "Are you happy with the Maven Central release? Are you sure you want to deploy the Github release?"
 run = '''
+#!/usr/bin/env bash
+set -euo pipefail
+# Push master and the release tag so GitHub has both before the GitHub
+# release is created; otherwise GitHub creates the tag at master's old tip.
+jj git push -b master
+git push origin "v$(sbot get version)"
+
 mvn njord:publish -Dnjord.publisher=jreleaser
 '''
 

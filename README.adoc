@@ -1,5 +1,7 @@
 = Tiles Maven Plugin - Version 2.46
 
+image:https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/jvm-repo-rebuild/reproducible-central/master/content/io/repaint/maven/tiles-maven-plugin/badge.json[Reproducible Builds,link=https://github.com/jvm-repo-rebuild/reproducible-central/blob/master/content/io/repaint/maven/tiles-maven-plugin/README.md]
+
 == Overview
 
 The _tiles-maven-plugin_ is a Maven Plugin that tries to bringing the *composition* that is available to

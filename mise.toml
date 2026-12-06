@@ -3,7 +3,14 @@
 java = "temurin-27.0.1.1+4"
 "aqua:restechnica/semverbot" = "latest"
 
+[tasks.build]
+run = "mvn clean verify"
+
+[tasks.test]
+run = "mvn clean install -Prun-its"
+
 [tasks.release]
+depends=["test"]
 usage = '''
 arg "[mode]" help="semverbot bump mode passed to sbot as -m MODE" default="patch"
 '''
